@@ -1,7 +1,7 @@
 # Guardify Middleware (Express.js)  ![Test Coverage](./coverage/badges.svg)
 
 
-[Guardify Middleware (Express.js)](https://www.npmjs.com/package/headerguard)
+[Guardify on npm](https://www.npmjs.com/package/guardify)
 
 Guardify is a Node.js middleware designed to enhance the security of your web applications by setting various HTTP security headers. It is easy to integrate and customizable based on your specific security requirements.
 
@@ -93,3 +93,6 @@ app.listen(3001, () => {
 
 With Guardify, you can ensure your application is well-protected while maintaining flexibility for customization. 🚀
 
+## License
+
+[ISC](LICENSE)

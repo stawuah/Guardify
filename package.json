@@ -5,10 +5,10 @@
   "main": "src/main.js",
   "repository": {
     "type": "git",
-    "url": "https://github.com/stawuah/xss.git"
+    "url": "https://github.com/stawuah/Guardify.git"
   },
   "bugs": {
-    "url": "http://github.com/stawuah/xss/issues"
+    "url": "https://github.com/stawuah/Guardify/issues"
   },
   "scripts": {
     "xss": "node hunt.js",
